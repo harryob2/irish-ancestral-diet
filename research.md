@@ -2,6 +2,10 @@
 
 Entries below distinguish primary evidence with a usable locator from collections for which only a catalogue or finding aid has been checked. Prior-use notes record what the initial search found. A missing study in that search leaves novelty open. A research contribution can also come from a new comparison of previously analysed records.
 
+The [wild plants chapter](wild-plants.md) identifies excavation reports, outstanding specialist tables and research leads for plant preparation. Its [context-level dataset](data/mesolithic-wild-plants.csv) records the source used for each find.
+
+The [cultural traces chapter](cultural-remains.md) adds primary references and research leads for fishing technology, historical wild-food customs and Irish fasting vocabulary.
+
 ## Extraction progress
 
 For the period before farming, see the [hunter-gatherer chapter](hunter-gatherers.md) and its research leads on shellfish seasonality and plant preparation. The [prehistoric dataset](data/prehistoric-food-observations.csv) compares plant, faunal, isotope and equipment evidence using distinct units.

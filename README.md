@@ -4,6 +4,7 @@ A historical guide to what people on the island of Ireland ate, when they ate it
 
 - [Read the guide](guide.md) for foods, daily meals, seasonal shortages and Wednesday and Friday fasting.
 - [Explore prehistoric hunter-gatherer food](hunter-gatherers.md), from Ice Age butchery evidence to Mesolithic fishing, hunting and plant gathering.
+- [Follow the cultural traces of Irish foodways](cultural-remains.md), from Mesolithic fish traps and hearths to early Irish fasts and recorded foraging customs.
 - [Explore the research register](research.md) for archive references, access, prior use and proposed analyses.
 - [Read the research method](method.md) for how the guide will expand and how to interpret gaps.
 - [See the transcription pilot](transcription.md) for the Antigravity model comparison and scan review method.
@@ -14,6 +15,7 @@ The initial source sweep is selective. The register tracks where evidence has be
 
 | Dataset | Coverage |
 | --- | --- |
+| [Mesolithic wild plants](data/mesolithic-wild-plants.csv) | Root, fruit and water-lily finds by context, with [excavation sources and preparation evidence](wild-plants.md). |
 | [Prehistoric food evidence](data/prehistoric-food-observations.csv) | Butchery, animal remains, plant samples, shell seasons and fishing structures. [Source and measurement notes](data/prehistoric-food-provenance.md) |
 | [Guide evidence](data/observations.csv) | Dated rules, remembered meals, archaeological observations and Strokestown Famine relief correspondence. |
 | [Ulster household food](data/ulster-diet-observations.csv) | Six Schools’ Collection extracts from Cavan, Monaghan and Donegal. The [museum access notes](data/ulster-questionnaire-access.md) explain what could be established about the separate Ulster Folk Museum questionnaire. |
