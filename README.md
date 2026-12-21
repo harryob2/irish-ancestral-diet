@@ -5,6 +5,7 @@ A historical guide to what people on the island of Ireland ate, when they ate it
 - [Read the guide](guide.md) for foods, daily meals, seasonal shortages and Wednesday and Friday fasting.
 - [Explore the research register](research.md) for archive references, access, prior use and proposed analyses.
 - [Read the research method](method.md) for how the guide will expand and how to interpret gaps.
+- [See the transcription pilot](transcription.md) for the Antigravity model comparison and scan review method.
 
 The initial source sweep is selective. The register tracks where evidence has been read directly, where a catalogue confirms material, and which questions have already been studied. The research scope includes digitized sources, paywalled collections, and surviving material that requires an archive visit.
 
