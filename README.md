@@ -4,7 +4,16 @@ A historical guide to what people on the island of Ireland ate, when they ate it
 
 - [Read the guide](guide.md) for foods, daily meals, seasonal shortages and Wednesday and Friday fasting.
 - [Explore the research register](research.md) for archive references, access, prior use and proposed analyses.
-- [Download the pilot evidence table](data/observations.csv) to compare dated rules, remembered meals and archaeological contexts. Each row describes one observation or rule, with its source and limits.
 - [Read the research method](method.md) for how the guide will expand and how to interpret gaps.
 
 The initial source sweep is selective. The register tracks where evidence has been read directly, where a catalogue confirms material, and which questions have already been studied. The research scope includes digitized sources, paywalled collections, and surviving material that requires an archive visit.
+
+## Extracted data
+
+| Dataset | Coverage |
+| --- | --- |
+| [Guide evidence](data/observations.csv) | Dated rules, remembered meals, archaeological observations and Strokestown Famine relief correspondence. |
+| [Ulster household food](data/ulster-diet-observations.csv) | Six Schools’ Collection extracts from Cavan, Monaghan and Donegal. The [museum access notes](data/ulster-questionnaire-access.md) explain what could be established about the separate Ulster Folk Museum questionnaire. |
+| [Lenten regulations](data/lenten-regulations.csv) | Annual diocesan notices extracted from *Dungarvan Observer* scans. [Comparison and provenance](data/lenten-regulations.md) |
+| [Clonmel workhouse provisions](data/clonmel-workhouse-provisions.csv) | Food orders and maize meal procurement decisions from September 1847. [Provenance and units](data/clonmel-provisions-provenance.md) |
+| [Ballinglanna plant remains](data/ballinglanna-contexts.csv) | Selected plant counts joined to excavation deposits and dating evidence. [Provenance and join notes](data/ballinglanna-provenance.md) |

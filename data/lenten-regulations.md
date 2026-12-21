@@ -1,0 +1,22 @@
+# Lenten regulations in Waterford and Lismore, 1920–1943
+
+The [dataset](lenten-regulations.csv) records five annual notices from the Roman Catholic Diocese of Waterford and Lismore, each published in the *Dungarvan Observer*. The rules describe what diocesan authorities prescribed for the Lent named in each notice. Household observance and the frequency of individual dispensations require separate evidence.
+
+| Lent | Ordinary Lenten Wednesday | Other Lenten abstinence days |
+| --- | --- | --- |
+| 1920 | Abstinence | Ash Wednesday, Fridays and Quarter Tense Saturday, 28 February |
+| 1925 | Abstinence | Ash Wednesday, Fridays and Quarter Tense Saturday, 7 March |
+| 1933 | Abstinence | Fridays and Quarter Tense Saturday, 11 March |
+| 1938 | Abstinence | Fridays and Quarter Tense Saturday, 12 March |
+| 1943 | Fasting with one full meal and customary smaller meals permitted | Ash Wednesday and Fridays |
+
+The notices for 1920, 1925 and 1933 explicitly remove both obligations on St Patrick’s Day. The 1938 and 1943 notices expressly exempt it in the fasting rule and state their abstinence schedules separately. Each notice ends both obligations at noon on Holy Saturday. All five allow lard and dripping as condiments even when the abstinence rule excludes meat and meat extracts. [1920, scan p. 3](https://archive.waterfordcouncil.ie/Historical%20Newspapers%2C%20Books%20and%20Journals/Newspapers/Dungarvan%20Observer/1920/Dungarvan_Observer_02_Feb_21.pdf#page=3) · [1925, scan p. 3](https://archive.waterfordcouncil.ie/Historical%20Newspapers%2C%20Books%20and%20Journals/Newspapers/Dungarvan%20Observer/1925/Dungarvan_Observer_02_Feb_28.pdf#page=3) · [1933, scan p. 2](https://archive.waterfordcouncil.ie/Historical%20Newspapers%2C%20Books%20and%20Journals/Newspapers/Dungarvan%20Observer/1933/dungarvan_observer_03_Mar_04.pdf#page=2) · [1938, scan p. 2](https://archive.waterfordcouncil.ie/Historical%20Newspapers%2C%20Books%20and%20Journals/Newspapers/Dungarvan%20Observer/1938/Dungarvan_Observer_03_Mar_05.pdf#page=2) · [1943, scan p. 4](https://archive.waterfordcouncil.ie/Historical%20Newspapers%2C%20Books%20and%20Journals/Newspapers/Dungarvan%20Observer/1943/Dungarvan_Observer_03_Mar_13.pdf#page=4)
+
+## Reading the data
+
+- Each row covers a single diocese and Lent. `scan_page` is the one-based page of the digitized issue. `rule_locator` identifies the sections in the notice.
+- “Ordinary Lenten Wednesday” excludes Ash Wednesday and dates subject to an exception, such as St Patrick’s Day. In 1933 and 1938 the notices include Wednesdays generally, which covers Ash Wednesday.
+- The 1925 scan prints “Sundays” in the sentence transferring abstinence to Wednesdays. Section II had just listed Saturdays, section IV allows meat on ordinary Saturdays, and section VI exempts Sundays. The dataset preserves the conflicting wording in the notes and uses the operative schedule from sections IV and VI for the Saturday and Sunday coding. Section II identifies Wednesday as the destination of the transfer. [1925, §§II, IV and VI](https://archive.waterfordcouncil.ie/Historical%20Newspapers%2C%20Books%20and%20Journals/Newspapers/Dungarvan%20Observer/1925/Dungarvan_Observer_02_Feb_28.pdf#page=3)
+- The scan for 1933 lists Mondays, Tuesdays, Thursdays and Saturdays as days when meat could be eaten at the main meal, with the specified Saturday exception. Section II independently includes Fridays among abstinence days for people exempt from fasting. [1933, §§I–II](https://archive.waterfordcouncil.ie/Historical%20Newspapers%2C%20Books%20and%20Journals/Newspapers/Dungarvan%20Observer/1933/dungarvan_observer_03_Mar_04.pdf#page=2)
+
+The current sample places the observed change in ordinary Wednesday abstinence between the 1938 and 1943 notices. The public issue directory skips 1939–1941 and lists only January and June issues for 1942. The Lent windows to check on microfilm or in a parallel newspaper begin around Ash Wednesday on 22 February 1939, 7 February 1940, 26 February 1941 and 18 February 1942. A verified intervening notice could narrow the interval. Later notices could help establish how long the 1943 rule lasted. [Public issue directory](https://filedn.eu/l40P8k9DAsNmBi2WfVocwS0/Historical%20Newspapers%2C%20Books%20%26%20Journals/Newspapers/Dungarvan%20Observer/) · [1942 holdings](https://filedn.eu/l40P8k9DAsNmBi2WfVocwS0/Historical%20Newspapers%2C%20Books%20%26%20Journals/Newspapers/Dungarvan%20Observer/1942/) · [Waterford newspaper microfilm](https://waterfordlibraries.ie/dungarvan-observer/)
