@@ -4,6 +4,8 @@ Entries below distinguish primary evidence with a usable locator from collection
 
 ## Extraction progress
 
+For the period before farming, see the [hunter-gatherer chapter](hunter-gatherers.md) and its research leads on shellfish seasonality and plant preparation. The [prehistoric dataset](data/prehistoric-food-observations.csv) compares plant, faunal, isotope and equipment evidence using distinct units.
+
 The repository now includes primary-source extracts for [Waterford and Lismore Lenten rules](data/lenten-regulations.md), [Clonmel workhouse provisioning](data/clonmel-provisions-provenance.md) and [Ballinglanna excavation samples](data/ballinglanna-provenance.md). Four Strokestown letters are indexed in the [guide evidence table](data/observations.csv). The [Ulster questionnaire access record](data/ulster-questionnaire-access.md) documents the series search and the avenue for retrieving completed returns. Six separate [Ulster folklore extracts](data/ulster-diet-observations.csv) can already be reviewed.
 
 ## Highest-priority work with existing data

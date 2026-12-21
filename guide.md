@@ -11,6 +11,8 @@
 
 ## What people ate
 
+For the period before farming, the [prehistoric hunter-gatherer chapter](hunter-gatherers.md) covers wild foods, fishing technology, cooking evidence and harvest seasons.
+
 | Period and setting | Foods the sources show |
 | --- | --- |
 | Mesolithic communities | Coastal deposits at Ferriter’s Cove preserve evidence from the transition to farming. Bone isotope studies show varied diets across the small number of studied individuals. At Stoneyisland Bog the results suggest possible freshwater fish, while other tested samples indicate mostly terrestrial protein. [Ferriter’s Cove excavation record](https://archaeologydataservice.ac.uk/library/browse/details.xhtml?recordId=3097346&recordType=Journal) · [Kador et al., Table 1 and stable isotope results](https://www.pure.ed.ac.uk/ws/portalfiles/portal/23383031/Kador_et_al.pdf#page=8) |
