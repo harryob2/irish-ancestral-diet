@@ -6,6 +6,8 @@ The [wild plants chapter](wild-plants.md) identifies excavation reports, outstan
 
 The [cultural traces chapter](cultural-remains.md) adds primary references and research leads for fishing technology, historical wild-food customs and Irish fasting vocabulary.
 
+The [plant preparation report](plant-preparation-research.md) tracks access to the Derragh and Clonava originals, compares published interpretations, and tests whether sample counts can be joined to the contexts used to infer preparation.
+
 ## Extraction progress
 
 For the period before farming, see the [hunter-gatherer chapter](hunter-gatherers.md) and its research leads on shellfish seasonality and plant preparation. The [prehistoric dataset](data/prehistoric-food-observations.csv) compares plant, faunal, isotope and equipment evidence using distinct units.

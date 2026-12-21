@@ -16,6 +16,7 @@ The initial source sweep is selective. The register tracks where evidence has be
 | Dataset | Coverage |
 | --- | --- |
 | [Mesolithic wild plants](data/mesolithic-wild-plants.csv) | Root, fruit and water-lily finds by context, with [excavation sources and preparation evidence](wild-plants.md). |
+| [Gortore plant samples](data/gortore-mesolithic-plant-samples.csv) and [Derragh sediment samples](data/derragh-sediment-samples.csv) | Sample-level transcriptions and [analysis of preparation and deposit formation](plant-preparation-research.md). |
 | [Prehistoric food evidence](data/prehistoric-food-observations.csv) | Butchery, animal remains, plant samples, shell seasons and fishing structures. [Source and measurement notes](data/prehistoric-food-provenance.md) |
 | [Guide evidence](data/observations.csv) | Dated rules, remembered meals, archaeological observations and Strokestown Famine relief correspondence. |
 | [Ulster household food](data/ulster-diet-observations.csv) | Six Schools’ Collection extracts from Cavan, Monaghan and Donegal. The [museum access notes](data/ulster-questionnaire-access.md) explain what could be established about the separate Ulster Folk Museum questionnaire. |
